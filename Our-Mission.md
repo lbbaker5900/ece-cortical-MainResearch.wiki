@@ -25,7 +25,7 @@ Research often focuses on point problems. This isn't unreasonable, research inst
 
 But the size of NNs require that performance be evaluated in the context of the system. The memory capacity of these NN systems require that data is constantly moved from memory to processing elements and back. The performance impact in a system context cannot be trivialized.
 
-[So lets discuss our research.](https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Our-Work)
+[So lets discuss our research.](https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Our-Work)
 
 
 

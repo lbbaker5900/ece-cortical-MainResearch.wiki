@@ -48,7 +48,7 @@ Now the instruction is actually an n-tuple where the tuple elements are descript
 Below we see the format of a 4-tuple instruction which we use to perform an activation calculation for a group of neurons.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/instruction4Tuple.jpg" align="middle" width="600"  ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/instruction4Tuple.jpg" align="middle" width="600"  ></a>
 </p>
 
 Now within a descriptor, we need to describe the various options such as storage descriptor pointer, number of operands etc..
@@ -58,7 +58,7 @@ Again, we employ a n-tuple format where the first tuple element describes the de
 These option elements are a two-tuple with option and associated value.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/descriptorTuple.jpg" align="middle" width="600"></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/descriptorTuple.jpg" align="middle" width="600"></a>
 </p>
 #
 The options currently supported with their associated codes are:
@@ -87,7 +87,7 @@ Below is a snapshot of an instruction transaction being transferred between the 
 You can see examples of normal and extended tuples.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/instructionWaveform.jpg" align="middle" height="200" width="1000" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/instructionWaveform.jpg" align="middle" height="200" width="1000" ></a>
 </p>
 
 In the waveform you can see how our implementation accommodates our variable length instruction and descriptor tuples. To delineate both the instruction and individual descriptors, we chose to implement side-band signals. These delineation signals are referred to as icntl and dcntl for the instruction and descriptor tuples respectively. 
@@ -103,5 +103,5 @@ The delineation signals are two bits wide and are coded as follows:
 |  Middle   |     0    |
 |   End     |     2    |
 
-OK, so we have been discussing , PEs, operand steams, operations, instruction formats, but how does this various information [move around our system.](https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/System-Overview)
+OK, so we have been discussing , PEs, operand steams, operations, instruction formats, but how does this various information [move around our system.](https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/System-Overview)
 

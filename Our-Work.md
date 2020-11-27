@@ -29,7 +29,7 @@ From a 3DIC perspective, our work employs a management layer, processing layers 
 Below is a high level diagram of the system.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/SolutionBlockDiagram.jpg" width="800" align="center" > </a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/SolutionBlockDiagram.jpg" width="800" align="center" > </a>
   
 Our baseline system will:
 * target single precision floating point for computations
@@ -50,13 +50,13 @@ An overview of the three major blocks is described below but will also be descri
 The Tezzaron DiRAM4 is a 3D-DRAM employs multiple memory array layers in conjunction with a control and IO layer.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/DiRAM4%20Stack%20Figure.png" align="center" width="500" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/DiRAM4%20Stack%20Figure.png" align="center" width="500" ></a>
 </p>
 
 The memory is formed from 64 disjoint sub-memories each providing upwards of 1Gigabit with a total capacity of at least 64 gigabit.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/DiRAM4Layout.jpg" align="center" width="400" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/DiRAM4Layout.jpg" align="center" width="400" ></a>
 </p>
 
 ### Manager Layer
@@ -85,7 +85,7 @@ During configuration and/or computations, data must be transported between manag
 When computing an ANN across multiple processing sub-systems, often neuron activation data must be shared between these sub-systems. In our case, the sub-system includes the DRAM port, the manager and the PE. An NoC within each management block communicates with each adjacent manager using a mesh network. This NoC has a forwarding table that can be reconfigured to provide more efficient routing for a given processing step.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/Mesh.jpg" align="center" width="400" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/Mesh.jpg" align="center" width="400" ></a>
 </p>
 
 ## Summary
@@ -95,23 +95,23 @@ We will go into the details a little later, but here is an overview of the syste
 The physical system includes the DRAM stack, a management layer, a PE layer and a TSV interconnect.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/StackDiagram.jpg" align="center" width="800" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/StackDiagram.jpg" align="center" width="800" ></a>
 </p>
 
 In the above diagram, the sections highlighted in dark green constitute a sub-system column. The sub-system column block diagram can be seen below.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/DetailedBlockDiagram.jpg" align="center" width="1000" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/DetailedBlockDiagram.jpg" align="center" width="1000" ></a>
 </p>
 
 Taking a closer look at the manager and processing engine layers.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/Manager.jpg" align="center" width="800" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/Manager.jpg" align="center" width="800" ></a>
 </p>
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/PE.jpg" align="center" width="800" ></a>
+<a href="url"><img src=https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/PE.jpg" align="center" width="800" ></a>
 </p>
 
 #
@@ -123,8 +123,8 @@ The research effort has included C++ and python programming with tight integrati
 Preliminary layouts have been performed to ensure we are meeting the goal of physically staying within the 3D column footprint. A manager and processing engine layout can be seen below.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/ManagerLayout.png" align="center" width="300" ></a>
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/PElayout.png" align="center" width="300" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/ManagerLayout.png" align="center" width="300" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/PElayout.png" align="center" width="300" ></a>
 </p>
 
 Once this baseline design is complete, the target NN algorithms will be ported to the system and analyzed.
@@ -133,7 +133,7 @@ We expect good performance for DNNs but BsB is TBD.
 
 Either way, some design changes, albeit small-ish are expected for each targeted NN algorithm.
 
-[So this is all well and good, but what value does our system provide?](https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Why)
+[So this is all well and good, but what value does our system provide?](https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Why)
 
 
 

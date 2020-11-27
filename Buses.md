@@ -10,8 +10,8 @@ Just to remind us, in our case a "meaningful" system is one that provides the ne
 Lets take another look at our 3D system
 
 <p align="center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/DetailedBlockDiagram.jpg" width="1000" ></a>
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/StackDiagram.jpg" width="400" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/DetailedBlockDiagram.jpg" width="1000" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/StackDiagram.jpg" width="400" ></a>
 </p>
 
 ## Manager/PE Buses
@@ -37,14 +37,14 @@ The downstream OOB bus also contains a tag to allow possible out-of-order execut
 It should be mentioned that all internal interfaces include flow control signals that operate in conjunction with input FIFOs. This allows the system to pipeline operations and data to maximize DRAM and system bandwidth.
 
 <p align="center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/stack_down_oob_wave_fig.jpg" width="500" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/stack_down_oob_wave_fig.jpg" width="500" ></a>
 </p>
 
 #### Downstream Data Bus
 The downstream data bus is used to transfer bulk data. This data is most often operand data for the AN activation operation but can also be used to transfer data to the SIMD memory for SIMD function operations or to the local memory for later operations involving the stOp modules or the SIMD.
 
 <p align="center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/stack_down_wave_fig.jpg" width="500" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/stack_down_wave_fig.jpg" width="500" ></a>
 </p>
 
 Our system provides a per lane flow control and a per lane valid. This allows the two lanes to become out of sync where at any clock the two pieces of data on the two lanes may not be the two arguments that take part in the same operation in the stOp. This flexibility allows us to smoothly accommodate the out-of-alignment memory access and not wait for the data from the memory to synchronize. It should be noted that the two arguments get realigned in the stOp receive FIFO.
@@ -55,7 +55,7 @@ The upstream bus is primarily designed to carry result data from the SIMD or stO
 The tag is matched with the operation and storage descriptors. If the storage descriptors are associated with other managers, the result data is replicated and to the local manager memory and sent over the NoC.
 
 <p align="center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/stack_up_wave_fig.jpg" width="600" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/stack_up_wave_fig.jpg" width="600" ></a>
 </p>
 
 #
@@ -72,7 +72,7 @@ Once the page is open, the user accesses a portion of the requested page over a 
 Below is a block diagram of a typical DRAM.
 
 <p align="center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/DRAMBlockDiagram.jpg" width="450" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/DRAMBlockDiagram.jpg" width="450" ></a>
 </p>
 
 Unlike SRAM, DRAM storage involves storing a charge on the gate of a MOSFET.
@@ -100,7 +100,7 @@ We achieve the increase in bandwidth by proposing that the DRAM expose more of i
 Without the limitations of having to transfer data beyond the chip stack, we believe we can expose a larger portion or perhaps all of the page and by staying within the 3D footprint we can transfer data over a very wide through-silicon-via interface.
 
 <p align="center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/DRAMBusChange.jpg" width="450" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/DRAMBusChange.jpg" width="450" ></a>
 </p>
 
 Now we still have to deal with the DRAM protocol, but this research demonstrates a design that can manage the DRAM and provide data to the PE such that the system makes effective use of the available raw DRAM bandwidth.
@@ -131,7 +131,7 @@ This work answers the question:
 An example DRAM waveform is shown below.
 
 <p align="center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/DRAMTiming.jpg" width="800" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/DRAMTiming.jpg" width="800" ></a>
 </p>
 
 The commands used when accessing the DRAM are as follows:

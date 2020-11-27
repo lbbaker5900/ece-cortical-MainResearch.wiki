@@ -7,7 +7,7 @@ Within the network, each AN can have hundreds of feeder (pre-synaptic) ANs.
 With popular DNNs, there are often tens of layers.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/fullDNN.jpg" align="middle" width="750" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/fullDNN.jpg" align="middle" width="750" ></a>
 </p>
 
 So in these ANNs, the memory requirements are significant. The storage is required for the input, the AN state and most significantly the weights for each of the ANs. This storage requirement often results in gigabytes of memory.
@@ -37,7 +37,7 @@ So, can we employ DRAM with minimal SRAM and still provide a high performance sy
 We believe a system can be designed with DRAM as the primary processing store.
 This will require careful use of data structures to describe storage within DRAM to ensure we make good use of the potential bandwidth. But there are other benefits we will take advantage of, but more about that later.
 
-[So lets review our research mission](https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Our-Mission)
+[So lets review our research mission](https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki//Our-Mission)
 
 
 

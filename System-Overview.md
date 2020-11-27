@@ -3,7 +3,7 @@
 Lets take a high level look at our 3D system
 
 <p align="left">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/FlowDiagram.jpg" width="600" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/FlowDiagram.jpg" width="600" ></a>
 </p>
 
 The diagram above shows:
@@ -14,9 +14,9 @@ The diagram above shows:
 * Result data being written back to main memory
 
 Lets take a closer look at one of our sub-system processing columns
-<p align="center"><a href="url"><img align="float:right" src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/columnSection.jpg" alt width="250" ></a></p>
+<p align="center"><a href="url"><img align="float:right" src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/columnSection.jpg" alt width="250" ></a></p>
 
-<a href="url"><img align="float:right" src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/DetailedFlowDiagram.jpg" width="600" ></a>
+<a href="url"><img align="float:right" src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/DetailedFlowDiagram.jpg" width="600" ></a>
 
 # Manager
 
@@ -111,7 +111,7 @@ The SIMD Upstream Controller (SUI) takes the data and encapsulates it in an Upst
 Lets put the above flow description in the context of the detailed sub-system column block diagram shown previously.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/DetailedBlockDiagramWithFlow.jpg" align="center" width="1000" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/DetailedBlockDiagramWithFlow.jpg" align="center" width="1000" ></a>
 </p>
 
 Its important to understand that the system control and data flows are asynchronous. The system is able to spawn control of all the sub-blocks and initiate operations without concern to any specific ordering.
@@ -121,4 +121,4 @@ All the interfaces between modules include a standard interface that includes a 
 For this reason, almost all of the interfaces between modules employ this "standard" interface along with FIFOs. This allows for some finite latency between the destination sending the ready signal and the source receiving the ready signal.
 
 
-[Lets take a look at those major control and data buses.](https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Buses)
+[Lets take a look at those major control and data buses.](https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Buses)

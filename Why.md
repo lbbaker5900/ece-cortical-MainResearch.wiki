@@ -171,4 +171,4 @@ So our current milestones are:
 
 Both feature addition and verification are a WIP.
 
-[So lets discuss some detailed research and implementation.](https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/System-Operations)
+[So lets discuss some detailed research and implementation.](https://github.edu/lbbaker5900/ece-cortical/-MainResearch/wiki/System-Operations)

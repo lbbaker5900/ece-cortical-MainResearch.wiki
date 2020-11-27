@@ -53,7 +53,7 @@ Now any given AN operates on a region of interest (ROI) within the input array.
 In the figure below, we see an input to a ANN layer in the form of a 2-D array along with the ROI of two ANs.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/roiStorage.jpg" align="middle" width="1000" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/roiStorage.jpg" align="middle" width="1000" ></a>
 </p>
 
 Now we mentioned the various connection weights are stored in multiple contiguous sections. However, its not possible to arrange the input in such a way that each ANs ROI can be stored in contiguous memory locations.
@@ -74,7 +74,7 @@ This storage descriptor contains, amongst other things the start address of the 
 The figure below shows the structure of our storage descriptor. The SOD, MOD and EOD are used to delineate each descriptor in memory and stand for start-of-descriptor, middle-of-descriptor and end-of-descriptor.
 
 <p align = "center">
-<a href="url"><img src="https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/blob/master/DOC/wikiImages/storageDesc.jpg" align="middle" width="500" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/storageDesc.jpg" align="middle" width="500" ></a>
 </p>
 
 Now although weights for a group of ANs will mostly be stored in contiguous memory, we still employ this structure to describe the storage but in this case the length/gap descriptor will only have a length field.
@@ -140,6 +140,6 @@ In addition, we also send the length of the vector of operands being sent from t
 
 
 
-[So lets look at our Instruction format.](https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Instruction-Format)
+[So lets look at our Instruction format.](https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Instruction-Format)
 
 
