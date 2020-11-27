@@ -117,7 +117,7 @@ However, the added complication is because the result may have to be written to 
 The operations performed by the stOp are primarily multiple-accumulate with a transfer to the SIMD or to local memory.
 
 <p align = "center">
-<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/3DSystem/DOC/wikiImages/streamingOpBlockDiagram.jpg" align="middle" width="700" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/3DSystem/DOC/wikiImages/streamingOpBlockDiagram.jpg" align="middle" width="600" ></a>
 </p>
 
 
