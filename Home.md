@@ -151,6 +151,7 @@ The basic processing of an artificial neuron is typically multiplying its inputs
 <p align = "center">
 <a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/master/DOC/wikiImages/AN.jpg" width="300" ></a>
 </p>
+![AN](https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/AN.jpg)
 
 To summarize, the weighted input from all the feeder ANs are accumulated and passed through an activation function to form the ANs output.
 
