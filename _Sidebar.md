@@ -11,14 +11,14 @@
 * [Future Work][futureWork]
 * [References][references]
 
-[Welcome]: https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki
-[Implementing-Deep-Neural-Networks]: https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Implementing-Deep-Neural-Networks
-[ourMission]: https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Our-Mission
-[ourWork]:https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Our-Work
-[whyUs]:https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Why
-[operations]:https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/System-Operations
-[instFormat]:https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Instruction-Format
-[sysOverview]:https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/System-Overview
-[buses]:https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Buses
-[futureWork]:https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/Future-Work
-[references]:https://github.ncsu.edu/ece-cortical/ece-cortical-3D-DRAM-ANN-system/wiki/References
+[Welcome]: https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki
+[Implementing-Deep-Neural-Networks]: https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Implementing-Deep-Neural-Networks
+[ourMission]: https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Our-Mission
+[ourWork]:https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Our-Work
+[whyUs]:https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Why
+[operations]:https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/System-Operations
+[instFormat]:https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Instruction-Format
+[sysOverview]:https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/System-Overview
+[buses]:https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Buses
+[futureWork]:https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Future-Work
+[references]:https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/References
