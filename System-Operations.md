@@ -116,6 +116,11 @@ However, the added complication is because the result may have to be written to 
 ## Streaming Operations
 The operations performed by the stOp are primarily multiple-accumulate with a transfer to the SIMD or to local memory.
 
+<p align = "center">
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/3DSystem/DOC/wikiImages/SIMDwrapperBlockDiagram.jpg" align="middle" width="1000" ></a>
+</p>
+
+
 Even though we will focus on the AN multiply-accumulate followed by a ReLu activation function, we have built flexibility into the stOp function to allow other functions to be added
 
 In most cases, the stOp module will operate on the AN state and weights provided by the manager and provide the result to the SIMD.
