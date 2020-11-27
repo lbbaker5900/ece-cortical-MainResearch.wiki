@@ -117,7 +117,7 @@ However, the added complication is because the result may have to be written to 
 The operations performed by the stOp are primarily multiple-accumulate with a transfer to the SIMD or to local memory.
 
 <p align = "center">
-<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/3DSystem/DOC/wikiImages/SIMDwrapperBlockDiagram.jpg" align="middle" width="1000" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/3DSystem/DOC/wikiImages/streamingOpBlockDiagram.jpg" align="middle" width="1000" ></a>
 </p>
 
 
@@ -127,6 +127,10 @@ In most cases, the stOp module will operate on the AN state and weights provided
 
 ## SIMD
 The SIMD is a 32-lane processor with some builtin special functions, such as the ReLu operation.
+
+<p align = "center">
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/3DSystem/DOC/wikiImages/SIMDwrapperBlockDiagram.jpg" align="middle" width="700" ></a>
+</p>
 
 The SIMD will take the result provided by the stOp and perform a ReLu. The result will, in most cases, then transmitted back to the manager.
 
