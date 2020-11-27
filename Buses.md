@@ -147,7 +147,7 @@ The commands used when accessing the DRAM are as follows:
 
 
 
-Back to the beginning [implementing](https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Home) a Deep Neural Network?
+[Back to the beginning](https://github.com/lbbaker5900/ece-cortical-MainResearch/wiki/Home)
 
 
 
