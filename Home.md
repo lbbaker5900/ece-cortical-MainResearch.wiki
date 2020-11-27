@@ -157,7 +157,7 @@ To summarize, the weighted input from all the feeder ANs are accumulated and pas
 An Artificial Neural Network (ANN) is formed using many ANs. Each AN has inputs connected to many feeder ANs and its output feeds many other ANs. For the most popular ANNs, the network is constructed using layers of ANs with the input on the left feeding forward through the network to the output on the right.
 
 <p align = "center">
-<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/tree/master/DOC/wikiImages/Network.jpg" align="middle" width="300" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/Network.jpg" align="middle" width="300" ></a>
 </p>
 
 The activation function is usually a Rectified Linear Unit (ReLu) or a sigmoid
