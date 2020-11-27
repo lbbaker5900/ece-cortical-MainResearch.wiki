@@ -111,7 +111,7 @@ Taking a closer look at the manager and processing engine layers.
 </p>
 
 <p align = "center">
-<a href="url"><img src=https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/PE.jpg" align="center" width="800" ></a>
+<a href="url"><img src="https://github.com/lbbaker5900/ece-cortical-MainResearch/blob/master/DOC/wikiImages/PE.jpg" align="center" width="800" ></a>
 </p>
 
 #
